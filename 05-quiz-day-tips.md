@@ -1,6 +1,10 @@
+---
+title: Quiz-day tips
+nav_order: 6
+---
+
 # Quiz-day tips
 
-[Back to the index](README.md)
 
 ## Before the quiz
 - Be in the lab by 13:50. KKI must take session 1 (14:00 to 15:40).

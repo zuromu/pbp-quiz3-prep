@@ -1,7 +1,12 @@
+---
+title: Docs map
+nav_order: 3
+---
+
 # Docs map
 
-[Back to the index](README.md)
 
+{: .warning }
 > **Only use what the quiz allows.** The official rules list the SCELE slides, the Django docs, localhost:8000 and W3Schools. If the TA confirms Flutter docs are allowed for Quiz 3, use this map. If not, use only the rows marked **Django** and the SCELE slides, and rely on the [cheat-sheet](03-cheat-sheet.md).
 >
 > All links below were checked and load (2 Dec 2026).

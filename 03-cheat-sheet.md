@@ -1,6 +1,10 @@
+---
+title: Cheat-sheet
+nav_order: 4
+---
+
 # Cheat-sheet to memorize
 
-[Back to the index](README.md)
 
 Every snippet here is used in the mock solutions, which pass `flutter analyze` on Flutter 3.47.9.
 

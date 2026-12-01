@@ -1,6 +1,10 @@
+---
+title: Debug list
+nav_order: 5
+---
+
 # Debug list
 
-[Back to the index](README.md)
 
 Read the **first red line** of the error. It usually names the file and line. Fix that one, then run again.
 

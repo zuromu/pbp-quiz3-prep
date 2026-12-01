@@ -1,8 +1,15 @@
+---
+title: "Mock 1: Plant Tracker"
+parent: Mock quizzes
+nav_order: 1
+---
+
 # Mock Quiz 1: Plant Tracker
 
-[Back to the index](../README.md)
 
 **Time:** 60 minutes. **Total:** 100 points. Easier than the real quiz, focused on Tutorial 8 and 9 plus one GET from Tutorial 10.
+
+[Download mock1.zip](../downloads/mock1.zip){: .btn .btn-primary } [See all files](files.md){: .btn }
 
 You get:
 - `backend/`: a finished Django REST Framework server. Do not change it, only run it.
@@ -111,4 +118,4 @@ flutter test
 
 The tests in `test/check_test.dart` check part B and the model. They fail until you finish those parts. They do not check everything, so also click through the app.
 
-When you are done, compare with [the solution](../solutions/README.md).
+When you are done, compare with [the solution](../solutions/mock1.md).

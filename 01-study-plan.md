@@ -1,14 +1,18 @@
+---
+title: Study plan
+nav_order: 2
+---
+
 # Study plan
 
-[Back to the index](README.md)
 
 The quiz is today at 14:00. You are in session 1 (KKI must take it), so be seated by 13:50. Sleep matters more than one extra hour of study. Stop by 03:30 at the latest.
 
 ## Tonight (about 3 to 3.5 hours)
 
 ### Block 1: setup and the backend (20 min)
-1. Read the warning at the top of [README](README.md). Open SCELE and find the Flutter slides (weeks 10 to 13). Slides are allowed in the quiz, so learn where they are now.
-2. Open `mock1/backend` and run it with the steps in [Cheat-sheet part 1](03-cheat-sheet.md#1-run-the-drf-backend-fast). Do it from memory the second time.
+1. Read the warning at the top of the [home page](index.md). Open SCELE and find the Flutter slides (weeks 10 to 13). Slides are allowed in the quiz, so learn where they are now.
+2. Download [mock1.zip](downloads/mock1.zip), unzip it, open `backend` and run it with the steps in [Cheat-sheet part 1](03-cheat-sheet.md#1-run-the-drf-backend-fast). Do it from memory the second time.
 3. Open `http://127.0.0.1:8000/api/v1/plants/` in the browser. You should see JSON.
 
 ### Block 2: forms (45 min), the most likely topic
@@ -23,7 +27,7 @@ The quiz is today at 14:00. You are in session 1 (KKI must take it), so be seate
 
 ### Block 4: Mock 1 (60 min, timed)
 1. Set a 60 minute timer. Do [Mock 1](mock1/SOAL.md) like the real quiz.
-2. Mark what you could not finish. Check [the solution](solutions/README.md) only after the timer ends.
+2. Mark what you could not finish. Check [the solution](solutions/mock1.md) only after the timer ends.
 
 ### Block 5: integration (30 min)
 1. Read [Cheat-sheet parts 8 to 10](03-cheat-sheet.md#8-model-with-fromjson-and-tojson) (model, http, FutureBuilder).
