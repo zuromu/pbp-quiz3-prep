@@ -21,7 +21,7 @@ The rules describe Quiz 3 as "Flutter fundamentals through Flutter Forms, Layout
 ## Mock quizzes
 
 - [Mock 1 (easier, about 60 min)](mock1/SOAL.md): form, drawer, navigation, list from the API
-- [Mock 2 (harder, 90 min)](mock2/SOAL.md): adds a detail page, POST with a token login, filters and a delete
+- Mock 2 (harder, 90 min), not finished yet, backend only in `mock2/backend`: adds a detail page, POST with a token login, filters and a delete
 
 Try each mock first. The answers are in [solutions/](solutions/README.md).
 
