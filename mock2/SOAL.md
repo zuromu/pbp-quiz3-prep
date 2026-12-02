@@ -145,4 +145,4 @@ flutter test
 
 `test/check_test.dart` checks parts A, C3 and F. It fails until those are done. It does not test the network, so also click through the app with the backend running.
 
-When you are done, compare with [the solution](../solutions/mock2.md).
+When you are done, compare with [the solution](../solutions/mock-2.md).

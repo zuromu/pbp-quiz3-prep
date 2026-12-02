@@ -26,13 +26,13 @@ PAGES = [
         [("Flutter starter", "mock2/workshop_hub"), ("Backend", "mock2/backend")],
     ),
     (
-        "solutions/mock1.md",
+        "solutions/mock-1.md",
         'title: "Mock 1 solution"\nparent: Solutions\nnav_order: 1',
         "solutions/_notes/mock1.md",
         [("Solution code", "solutions/mock1/plant_tracker")],
     ),
     (
-        "solutions/mock2.md",
+        "solutions/mock-2.md",
         'title: "Mock 2 solution"\nparent: Solutions\nnav_order: 2',
         "solutions/_notes/mock2.md",
         [("Solution code", "solutions/mock2/workshop_hub")],

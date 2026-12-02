@@ -36,8 +36,8 @@ Flutter forms, layouts and navigation, plus calling a Django REST Framework back
 
 | Mock | Time | Covers | Problem sheet | Code | Download | Solution |
 |---|---|---|---|---|---|---|
-| 1. Plant Tracker | 60 min | GridView, SnackBar, form + validators, drawer, push / pushReplacement, GET + FutureBuilder | [Soal](mock1/SOAL.md) | [Files](mock1/files.md) | [mock1.zip](downloads/mock1.zip) | [Solution](solutions/mock1.md) |
-| 2. Workshop Hub | 90 min | Everything in Mock 1 plus date picker, switch, filters, token login with provider, POST, DELETE, detail page | [Soal](mock2/SOAL.md) | [Files](mock2/files.md) | [mock2.zip](downloads/mock2.zip) | [Solution](solutions/mock2.md) |
+| 1. Plant Tracker | 60 min | GridView, SnackBar, form + validators, drawer, push / pushReplacement, GET + FutureBuilder | [Soal](mock1/SOAL.md) | [Files](mock1/files.md) | [mock1.zip](downloads/mock1.zip) | [Solution](solutions/mock-1.md) |
+| 2. Workshop Hub | 90 min | Everything in Mock 1 plus date picker, switch, filters, token login with provider, POST, DELETE, detail page | [Soal](mock2/SOAL.md) | [Files](mock2/files.md) | [mock2.zip](downloads/mock2.zip) | [Solution](solutions/mock-2.md) |
 
 Each zip has the soal, the `backend/` folder and the Flutter starter. Unzip it, follow the setup at the top of the soal, set a timer, and only open the solution afterwards.
 

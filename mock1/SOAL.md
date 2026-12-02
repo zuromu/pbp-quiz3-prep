@@ -118,4 +118,4 @@ flutter test
 
 The tests in `test/check_test.dart` check part B and the model. They fail until you finish those parts. They do not check everything, so also click through the app.
 
-When you are done, compare with [the solution](../solutions/mock1.md).
+When you are done, compare with [the solution](../solutions/mock-1.md).

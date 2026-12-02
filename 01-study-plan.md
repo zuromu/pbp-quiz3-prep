@@ -27,7 +27,7 @@ The quiz is today at 14:00. You are in session 1 (KKI must take it), so be seate
 
 ### Block 4: Mock 1 (60 min, timed)
 1. Set a 60 minute timer. Do [Mock 1](mock1/SOAL.md) like the real quiz.
-2. Mark what you could not finish. Check [the solution](solutions/mock1.md) only after the timer ends.
+2. Mark what you could not finish. Check [the solution](solutions/mock-1.md) only after the timer ends.
 
 ### Block 5: integration (30 min)
 1. Read [Cheat-sheet parts 8 to 10](03-cheat-sheet.md#8-model-with-fromjson-and-tojson) (model, http, FutureBuilder).
